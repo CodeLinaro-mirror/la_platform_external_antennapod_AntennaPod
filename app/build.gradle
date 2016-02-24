@@ -4,7 +4,6 @@ apply plugin: "com.android.application"
 apply plugin: "me.tatarka.retrolambda"
 
 repositories {
-    maven { url "https://jitpack.io" }
     mavenCentral()
 }
 
@@ -33,16 +32,12 @@ dependencies {
     compile "com.artemzin.rxjava:proguard-rules:$rxJavaRulesVersion"
     compile "com.joanzapata.iconify:android-iconify-fontawesome:$iconifyVersion"
     compile "com.joanzapata.iconify:android-iconify-material:$iconifyVersion"
-    compile("com.github.afollestad.material-dialogs:commons:$materialDialogsVersion") {
-        transitive = true
-    }
+    compile project(':material-dialogs')
     compile "com.yqritc:recyclerview-flexibledivider:$recyclerviewFlexibledividerVersion"
     compile("com.githang:viewpagerindicator:2.5@aar") {
         exclude module: "support-v4"
     }
-
-    compile "com.github.AntennaPod:AntennaPod-AudioPlayer:$audioPlayerVersion"
-
+    compile project(':audioplayer-library')
     compile project(":core")
 }
 

@@ -33,7 +33,6 @@ android {
 }
 
 repositories {
-    maven { url "https://jitpack.io" }
     mavenCentral()
 }
 
@@ -56,5 +55,5 @@ dependencies {
     compile "de.greenrobot:eventbus:$eventbusVersion"
     compile "io.reactivex:rxandroid:$rxAndroidVersion"
 
-    compile "com.github.AntennaPod:AntennaPod-AudioPlayer:$audioPlayerVersion"
+    compile project(':audioplayer-library')
 }

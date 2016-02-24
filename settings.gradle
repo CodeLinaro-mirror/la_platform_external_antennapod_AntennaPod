@@ -1,2 +1,8 @@
 include ':app'
 include ':core'
+include ':audioplayer-library'
+project(':audioplayer-library').projectDir = new File(rootDir, '../AudioPlayer/library')
+include ':material-dialogs'
+project(':material-dialogs').projectDir = new File(rootDir, '../afollestad/commons')
+include ':material-dialogs-core'
+project(':material-dialogs-core').projectDir = new File(rootDir, '../afollestad/core')
